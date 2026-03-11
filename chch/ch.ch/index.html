@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sunflower Journey</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:linear-gradient(120deg,#ffecd2,#fcb69f,#a1c4fd,#c2ffd8);
+background-size:400% 400%;
+animation:bgMove 15s infinite alternate;
+color:#333;
+line-height:1.6;
+scroll-behavior:smooth;
+}
+
+/* animated background */
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-weight:700;
+font-size:20px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ffd700;
+}
+
+/* HERO SLIDER */
+
+header{
+height:100vh;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+opacity:0;
+transition:1s;
+}
+
+.slide.active{
+opacity:1;
+}
+
+.heroContent{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+text-align:center;
+background:rgba(0,0,0,0.45);
+padding:50px;
+border-radius:15px;
+}
+
+.heroContent h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.heroContent p{
+font-size:20px;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+background:linear-gradient(45deg,#ffcc00,#ff6a00);
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* SECTIONS */
+
+section{
+padding:90px 10%;
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+
+h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* PROGRAM */
+
+.program{
+background:linear-gradient(135deg,#fff9c4,#ffe082);
+border-radius:15px;
+}
+
+/* CTA */
+
+.cta{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+border-radius:15px;
+}
+
+/* CONTACT */
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+padding:12px;
+border-radius:8px;
+border:none;
+}
+
+.contact button{
+padding:12px;
+background:#ff6a00;
+color:white;
+border:none;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+.footer{
+background:#111;
+color:#ccc;
+text-align:center;
+padding:50px;
+margin-top:50px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:28px;
+padding:15px 18px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.heroContent h1{
+font-size:38px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<div class="logo">🌻 Sunflower Journey</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#programs">Programs</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<header>
+
+<div class="slide active" style="background-image:url('kids-group.jpg')"></div>
+<div class="slide" style="background-image:url('dance-group.jpg')"></div>
+<div class="slide" style="background-image:url('chalk-art1.jpg')"></div>
+<div class="heroContent" style="background: url('your-image.jpg') no-repeat center center; background-size: cover;">
+ <div class="heroContent" style="background: url('assets/img/WhatsApp Image 2026-03-02 at 2.01.24 PM(2).jpeg') no-repeat center center; background-size: cover;">
+  <h1>Sunflower Journey</h1>
+  <p>Arts Development Project</p>
+  <p>Talent Development through Arts, Education & Dance</p>
+  <a href="#about" class="btn">Explore Our Mission</a>
+</div>
+</div>
+
+</header>
+
+<section id="about">
+
+<h2>About the Project</h2>
+
+<p>
+Sunflower Journey empowers young people through art, dance, storytelling and mentorship.
+We create spaces where creativity grows and young talents discover their voice.
+</p>
+    <p>en this guy really know how to cook it right</p>
+    <img src="assets/img/WhatsApp Image 2026-03-02 at 2.01.24 PM(1).jpeg" alt="" style="max-height: 600px">
+
+</section>
+
+<section id="gallery">
+
+<h2>Creativity & Learning</h2>
+
+<div class="gallery">
+
+<img src="assets/img/WhatsApp Image 2026-03-02 at 2.01.44 PM.jpeg">
+<img src="assets/img/WhatsApp Image 2026-03-02 at 2.02.44 PM.jpeg">
+<img src="assets/img/WhatsApp Image 2026-03-02 at 2.02.45 PM(1).jpeg">
+
+</div>
+
+</section>
+
+<section class="program" id="programs">
+
+<h2>Youth Dance Programs</h2>
+
+<p>
+Our dance programs help youth develop confidence, teamwork and artistic expression.
+</p>
+
+<div class="gallery">
+
+<img src="assets/img/WhatsApp Image 2026-03-02 at 2.02.45 PM(2).jpeg"><br><img src="assets/img/WhatsApp Image 2026-03-02 at 2.02.45 PM.jpeg" alt=""><br><img
+        src="assets/img/WhatsApp Image 2026-03-02 at 2.02.44 PM.jpeg" alt="">
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Support Our Mission</h2>
+
+<p>Help us empower more young artists and leaders.</p>
+
+<a href="#" class="btn">Get Involved</a>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="4" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<div class="footer">
+
+<p>Sunflower Journey Arts Development Project</p>
+<p>Created by Hillary</p>
+    <p>tiktok @huge nation</p>
+
+</div>
+
+<a href="https://wa.me/254706800969" class="whatsapp">💬</a>
+
+<script>
+
+/* hero slider */
+
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+setInterval(()=>{
+slides[index].classList.remove("active");
+index=(index+1)%slides.length;
+slides[index].classList.add("active");
+},4000);
+
+</script>
+
+</body>
+</html>
+
